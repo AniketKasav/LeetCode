@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AniketKasav/LeetCode/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/AniketKasav/LeetCode/tree/master/0279-perfect-squares) |
 | [0441-arranging-coins](https://github.com/AniketKasav/LeetCode/tree/master/0441-arranging-coins) |
+| [0492-construct-the-rectangle](https://github.com/AniketKasav/LeetCode/tree/master/0492-construct-the-rectangle) |
 | [0836-rectangle-overlap](https://github.com/AniketKasav/LeetCode/tree/master/0836-rectangle-overlap) |
 | [1137-n-th-tribonacci-number](https://github.com/AniketKasav/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AniketKasav/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
