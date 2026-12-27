@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/AniketKasav/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/AniketKasav/LeetCode/tree/master/1927-sum-game) |
 | [2409-count-days-spent-together](https://github.com/AniketKasav/LeetCode/tree/master/2409-count-days-spent-together) |
+| [3099-harshad-number](https://github.com/AniketKasav/LeetCode/tree/master/3099-harshad-number) |
 | [3524-find-x-value-of-array-i](https://github.com/AniketKasav/LeetCode/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AniketKasav/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/AniketKasav/LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
