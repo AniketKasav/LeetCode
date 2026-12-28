@@ -1,22 +1,34 @@
 class Solution {
+    private int value(char c) {
+        switch (c) {
+            case 'I': return 1;
+            case 'V': return 5;
+            case 'X': return 10;
+            case 'L': return 50;
+            case 'C': return 100;
+            case 'D': return 500;
+            case 'M': return 1000;
+            default: return 0;
+        }
+    }
     public int romanToInt(String s) {
-        HashMap<Character,Integer> mp=new HashMap<>();
-        mp.put('I',1);
-        mp.put('V',5);
-        mp.put('X',10);
-        mp.put('L',50);
-        mp.put('C',100);
-        mp.put('D',500);
-        mp.put('M',1000);
+        // HashMap<Character,Integer> mp=new HashMap<>();
+        // mp.put('I',1);
+        // mp.put('V',5);
+        // mp.put('X',10);
+        // mp.put('L',50);
+        // mp.put('C',100);
+        // mp.put('D',500);
+        // mp.put('M',1000);
 
         int ans=0;
 
         for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
-            if(i+1<s.length() && mp.get(ch)<mp.get(s.charAt(i+1))){
-                ans-=mp.get(ch);
+            if(i+1<s.length() && value(ch)<value(s.charAt(i+1))){
+                ans-=value(ch);
             }else{
-                ans+=mp.get(ch);
+                ans+=value(ch);
             }
         }
         return ans;
